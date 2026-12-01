@@ -1,0 +1,8 @@
+{
+  "name": "Remix 단톡방의 그림자",
+  "description": "디지털 윤리와 사이버 추리를 주제로 한 인터랙티브 메신저 미스터리 게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
